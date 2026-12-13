@@ -1,0 +1,12 @@
+# Render Blueprint: New + > Blueprint, point at this repo.
+services:
+  - type: web
+    name: reviewshield-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: REVIEWSHIELD_API_KEY
+        generateValue: true
+      - key: WEB_CONCURRENCY
+        value: "1"

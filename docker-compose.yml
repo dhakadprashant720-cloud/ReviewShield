@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "5000:8000"
+    environment:
+      PORT: 8000
+      REVIEWSHIELD_API_KEY: ${REVIEWSHIELD_API_KEY:-}
+      CORS_ORIGINS: ${CORS_ORIGINS:-*}
+    restart: unless-stopped

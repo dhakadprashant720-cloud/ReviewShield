@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ReviewShield</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" width="28" height="28">
+    <h1>ReviewShield</h1>
+    <span id="status" class="dot" title="API status"></span>
+  </header>
+
+  <section class="stats">
+    <div><b id="total">0</b><span>Scanned</span></div>
+    <div class="bad"><b id="fake">0</b><span>Likely fake</span></div>
+    <div class="good"><b id="genuine">0</b><span>Genuine</span></div>
+  </section>
+  <p id="msg" class="msg"></p>
+  <button id="scan" class="primary">Scan this page</button>
+
+  <section>
+    <h2>Check a review</h2>
+    <textarea id="text" rows="4" placeholder="Paste any review text…"></textarea>
+    <button id="check">Analyze</button>
+    <p id="result" class="result"></p>
+  </section>
+
+  <details>
+    <summary>Settings</summary>
+    <label>API URL <input id="apiUrl" type="url" placeholder="https://your-api.onrender.com"></label>
+    <label>API key (optional) <input id="apiKey" type="password"></label>
+    <label class="row"><input id="autoScan" type="checkbox"> Scan automatically on supported sites</label>
+    <button id="save">Save settings</button>
+  </details>
+  <script src="popup.js"></script>
+</body>
+</html>

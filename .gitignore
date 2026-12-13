@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+logs/
+.env
+.DS_Store
+
+# Large / regenerable artifacts
+data/raw/*
+!data/raw/.gitkeep
+notebooks/data/
+notebooks/processed_data/
+notebooks/models/
+models/random_forest.pkl

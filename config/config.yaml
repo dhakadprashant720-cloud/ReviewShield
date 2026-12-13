@@ -1,0 +1,20 @@
+paths:
+  raw_data: data/raw/fake_reviews_dataset.csv
+  model: models/best_model.pkl
+  vectorizer: models/tfidf_vectorizer.pkl
+  comparison: models/model_comparison.csv
+
+training:
+  test_size: 0.2
+  random_state: 42
+
+tfidf:
+  stop_words: english
+  max_features: 20000
+  ngram_range: [1, 2]
+  min_df: 3
+
+api:
+  max_reviews_per_request: 200
+  max_review_chars: 5000
+  min_review_chars: 3

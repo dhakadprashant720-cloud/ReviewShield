@@ -1,0 +1,11 @@
+.git
+.github
+extension
+notebooks
+tests
+data
+docs
+logs
+__pycache__
+*.pyc
+.venv
